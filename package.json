@@ -1,0 +1,13 @@
+{
+  "name": "richet",
+  "version": "1.0.0",
+  "description": "A lightning-fast, real-time chat application built for seamless communication.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "keywords": ["chat", "messaging", "real-time", "communication", "nodejs", "react"],
+  "author": "Kunal Singh",
+  "license": "ISC"
+}
